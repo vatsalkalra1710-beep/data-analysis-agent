@@ -82,7 +82,7 @@ streamlit run app.py
 
 ## 8. Current errors / unresolved issues
 
-No known failing tests or lint issues in the last run. Live provider behavior remains unverified because no API credentials were supplied. Python setup initially lacked pytest; installing `pip install -e ".[dev]"` resolved that environment issue. A local Git repository is initialized on `master`. The GitHub repository `vatsalkalra1710-beep/data-analysis-agent` exists with public visibility; the local checkout has no Git remote configured.
+No known failing tests or lint issues in the last run. Live provider behavior remains unverified because no API credentials were supplied. Python setup initially lacked pytest; installing `pip install -e ".[dev]"` resolved that environment issue. The local Git repository is on `main`, tracking `origin/main` at the public GitHub repository `vatsalkalra1710-beep/data-analysis-agent`.
 
 ## 9. Tests completed and results
 
